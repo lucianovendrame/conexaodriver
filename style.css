@@ -1,0 +1,212 @@
+/* ---- Variáveis e Configurações Globais ---- */
+:root {
+    --primary-color: #0d2f44;  /* Azul escuro do logo */
+    --secondary-color: #17a2b8; /* Azul claro do logo */
+    --background-light: #f7f9fa;
+    --text-color: #333;
+    --text-light: #fff;
+    --font-family: 'Poppins', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-family);
+    color: var(--text-color);
+    background-color: #fff;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 30px;
+}
+
+/* ---- Botões (CTA) ---- */
+.btn {
+    display: inline-block;
+    padding: 12px 28px;
+    border-radius: 50px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    margin: 5px;
+    border: 2px solid transparent;
+}
+
+.btn-primary {
+    background-color: var(--secondary-color);
+    color: var(--text-light);
+}
+
+.btn-primary:hover {
+    background-color: #1dc4e0;
+    transform: translateY(-3px);
+}
+
+.btn-secondary {
+    background-color: transparent;
+    color: var(--text-light);
+    border-color: var(--text-light);
+}
+
+.btn-secondary:hover {
+    background-color: var(--text-light);
+    color: var(--primary-color);
+    transform: translateY(-3px);
+}
+
+.btn i {
+    margin-right: 8px;
+}
+
+/* ---- Seção Hero ---- */
+.hero {
+    background: linear-gradient(45deg, #0d2f44, #17a2b8);
+    color: var(--text-light);
+    padding: 100px 0;
+    text-align: center;
+}
+
+.hero .logo {
+    width: 350px;
+    margin-bottom: 1rem;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 1rem;
+}
+
+.hero .subtitle {
+    font-size: 1.2rem;
+    max-width: 600px;
+    margin: 0 auto 2rem auto;
+    opacity: 0.9;
+}
+
+/* ---- Seção de Vantagens (Features) ---- */
+.features {
+    padding: 80px 0;
+    background-color: var(--background-light);
+}
+
+.features .container {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    text-align: center;
+}
+
+.feature-item .feature-icon {
+    font-size: 3rem;
+    color: var(--secondary-color);
+    margin-bottom: 1rem;
+}
+
+.feature-item h3 {
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+    color: var(--primary-color);
+}
+
+/* ---- Seção "Como Funciona" ---- */
+.how-it-works {
+    padding: 80px 0;
+    text-align: center;
+}
+
+.how-it-works h2 {
+    font-size: 2.5rem;
+    margin-bottom: 3rem;
+    color: var(--primary-color);
+}
+
+.steps {
+    display: flex;
+    justify-content: space-around;
+}
+
+.step {
+    max-width: 200px;
+}
+
+.step span {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+    background-color: var(--secondary-color);
+    color: var(--text-light);
+    font-size: 1.5rem;
+    font-weight: 700;
+    border-radius: 50%;
+    margin-bottom: 1rem;
+}
+
+/* ---- CTA Secundário ---- */
+.secondary-cta {
+    background-color: var(--primary-color);
+    color: var(--text-light);
+    padding: 60px 0;
+    text-align: center;
+}
+
+.secondary-cta h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+/* ---- Rodapé ---- */
+.footer {
+    background-color: #081c29;
+    color: rgba(255, 255, 255, 0.7);
+    padding: 50px 0 20px 0;
+}
+
+.footer .container {
+    text-align: center;
+}
+
+.footer-content {
+    margin-bottom: 2rem;
+}
+
+.footer-content h3 {
+    color: var(--text-light);
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+}
+
+.footer-content p { margin: 5px 0; }
+.footer a {
+    color: var(--secondary-color);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+.footer a:hover { color: var(--text-light); }
+
+.footer-links {
+    margin-bottom: 2rem;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    font-size: 1.1rem;
+}
+
+/* ---- Responsividade para Mobile ---- */
+@media (max-width: 768px) {
+    .hero h1 { font-size: 2.2rem; }
+    .features .container, .steps {
+        flex-direction: column;
+        align-items: center;
+        gap: 40px;
+    }
+}
